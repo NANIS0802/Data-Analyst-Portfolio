@@ -13,7 +13,6 @@ Information Technology student at Hoa Sen University, seeking a **Data Analyst I
 | [🗄️ Job Market SQL Analysis](https://github.com/NANIS0802/Data-Jobs-SQL-Analysis-MySQL) | MySQL, CTEs, Window Functions | 12,589 records: salary tiers, remote work share, SQL/Python demand |
 
 ## 🛠️ Skills
-
-**Excel:** Power Query, PivotTable, Slicers & Timelines, XLOOKUP, MEDIAN, COUNTIFS
-**SQL:** MySQL, CTEs, Window Functions, CASE WHEN, data cleaning
-**Analytics:** Data Cleaning, EDA, Data Visualization, Dashboards
+* **Excel:** Power Query, PivotTable, Slicers & Timelines, XLOOKUP, MEDIAN, COUNTIFS
+* **SQL:** MySQL, CTEs, Window Functions, CASE WHEN, data cleaning
+* **Analytics:** Data Cleaning, EDA, Data Visualization, Dashboards
